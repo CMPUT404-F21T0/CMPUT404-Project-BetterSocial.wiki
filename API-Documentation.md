@@ -46,13 +46,20 @@ DELETE `https://cmput404-bettersocial.herokuapp.com/api/author/{AUTHOR_ID}/posts
 - Deletes the post with `POST_ID` created by author with `AUTHOR_ID`
 
 <hr>
-## INTERNAL USE ENDPOINTS
+
+## POSTS INTERNAL USE ENDPOINTS
 
 GET `https://cmput404-bettersocial.herokuapp.com/api/author/{AUTHOR_ID}/posts/`
 - Gets all posts made by author with `AUTHOR_ID`
 
 POST `https://cmput404-bettersocial.herokuapp.com/api/author/{AUTHOR_ID}/posts/`
 - Creates a post by author with `AUTHOR_ID`
+
+GET `https://cmput404-bettersocial.herokuapp.com/api/remote-posts`
+- Gets remote posts only
+
+GET `https://cmput404-bettersocial.herokuapp.com/api/posts`
+- Gets all the local posts in the database
 
 # Comments
 GET `https://cmput404-bettersocial.herokuapp.com/api/author/{AUTHOR_ID}/posts/{POST_ID}/comments`
